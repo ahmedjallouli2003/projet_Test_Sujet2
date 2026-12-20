@@ -1,0 +1,72 @@
+{
+    "suite": "ai",
+    "iteration": 17,
+    "total_tests": 8,
+    "passed": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "valid": true,
+    "success": true,
+    "testcases": [
+        {
+            "name": "testCreateOrderInvalidQuantityZero",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.55,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderInsufficientStock",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.085,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderNotificationFailureRollback",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.082,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderSuccess",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.048,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderProductNotFound",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.03,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderExactStock",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.028,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderPaymentRejected",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.041,
+            "message": ""
+        },
+        {
+            "name": "testCreateOrderInvalidQuantityNegative",
+            "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+            "status": "PASSED",
+            "duration_seconds": 0.024,
+            "message": ""
+        }
+    ],
+    "reason": null,
+    "execution_time_seconds": 24.433,
+    "return_code": 0
+}

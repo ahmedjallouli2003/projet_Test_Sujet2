@@ -1,0 +1,82 @@
+{
+    "final_status": "SUCCESS",
+    "repair_required": true,
+    "repair_successful": true,
+    "repair_attempts": 1,
+    "repair_success_rate": 100.0,
+    "total_repair_time_seconds": 5.814,
+    "total_pipeline_time_seconds": 44.936,
+    "prompt_tokens": 5463,
+    "completion_tokens": 2000,
+    "total_repair_tokens": 7463,
+    "history": [
+        {
+            "event": "diagnosis",
+            "attempt": 0,
+            "error_type": "VALIDATION_ERROR",
+            "repairable": true,
+            "message": "OrderServiceGeneratedIT.java must extend IntegrationTestBase",
+            "errors": [
+                "OrderServiceGeneratedIT.java must extend IntegrationTestBase"
+            ]
+        },
+        {
+            "event": "repair",
+            "attempt": 1,
+            "metadata": {
+                "model": "openai/gpt-oss-120b",
+                "temperature": 0.2,
+                "reasoning_effort": "medium",
+                "finish_reason": "stop",
+                "repair_time_seconds": 5.814,
+                "usage": {
+                    "completion_tokens": 2000,
+                    "prompt_tokens": 5463,
+                    "total_tokens": 7463,
+                    "completion_tokens_details": {
+                        "accepted_prediction_tokens": null,
+                        "audio_tokens": null,
+                        "reasoning_tokens": 242,
+                        "rejected_prediction_tokens": null,
+                        "text_tokens": null
+                    },
+                    "prompt_tokens_details": null,
+                    "queue_time": 0.058739142,
+                    "prompt_time": 0.920131549,
+                    "completion_time": 4.50591659,
+                    "total_time": 5.426048139
+                }
+            },
+            "status": "ACCEPTED"
+        },
+        {
+            "event": "execution",
+            "attempt": 1,
+            "status": "SUCCESS",
+            "evaluation": {
+                "total_tests": 8,
+                "passed": 8,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0,
+                "test_duration_seconds": 14.771,
+                "success_rate": 100.0,
+                "build_success": true,
+                "execution_time_seconds": 27.036782900002436,
+                "reports_found": 1,
+                "coverage": {
+                    "INSTRUCTION": 37.5,
+                    "BRANCH": 58.33,
+                    "LINE": 36.81,
+                    "COMPLEXITY": 29.41,
+                    "METHOD": 26.67,
+                    "CLASS": 62.5
+                }
+            }
+        }
+    ],
+    "case_id": "R01",
+    "case_name": "Missing IntegrationTestBase",
+    "expected_behavior": "SUCCESS",
+    "experiment_passed": true
+}

@@ -1,0 +1,22 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 6,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderSuccess",
+            "message": "\nnotificationClientImpl bean.sendConfirmation(\n    tn.enis.smartorder.entity.Order@37bf6779\n);\nWanted 1 time:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess(OrderServiceGeneratedIT.java:77)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+        },
+        {
+            "name": "testCreateOrderExactStock",
+            "message": "\nnotificationClientImpl bean.sendConfirmation(\n    tn.enis.smartorder.entity.Order@689d9f1c\n);\nWanted 1 time:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock(OrderServiceGeneratedIT.java:147)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 26.111,
+    "return_code": 1,
+    "status": "KILLED"
+}

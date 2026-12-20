@@ -1,0 +1,18 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 7,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderSuccess",
+            "message": "expected: not <null>"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 26.603,
+    "return_code": 1,
+    "status": "KILLED"
+}

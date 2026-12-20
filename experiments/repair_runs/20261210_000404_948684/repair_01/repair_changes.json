@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Test class does not extend IntegrationTestBase as required by validation.",
+        "correction": "Changed class declaration to extend IntegrationTestBase (public class OrderServiceGeneratedIT extends IntegrationTestBase).",
+        "justification": "IntegrationTestBase provides the required SpringBootTest configuration and PostgreSQL test container; extending it satisfies the validation rule without altering test logic."
+    }
+]

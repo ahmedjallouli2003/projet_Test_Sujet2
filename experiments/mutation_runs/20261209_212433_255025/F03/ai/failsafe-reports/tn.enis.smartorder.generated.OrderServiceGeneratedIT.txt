@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.generated.OrderServiceGeneratedIT
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 14.79 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected -- Time elapsed: 0.039 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected tn.enis.smartorder.exception.PaymentFailedException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3128)
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected(OrderServiceGeneratedIT.java:99)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

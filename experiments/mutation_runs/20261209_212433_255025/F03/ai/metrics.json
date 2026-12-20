@@ -1,0 +1,18 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 7,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderPaymentRejected",
+            "message": "Expected tn.enis.smartorder.exception.PaymentFailedException to be thrown, but nothing was thrown."
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 30.183,
+    "return_code": 1,
+    "status": "KILLED"
+}

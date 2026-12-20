@@ -1,0 +1,9 @@
+﻿Fault ID,Fault Name,Manual Status,Manual Failures,AI Status,AI Failures
+F01,Stock Not Decreased,INVALID,,INVALID,
+F02,Incorrect Payment Amount,REVIEW_REQUIRED,2,REVIEW_REQUIRED,1
+F03,Ignored Payment Rejection,KILLED,1,KILLED,1
+F04,Missing Order Persistence,KILLED,2,KILLED,1
+F05,Duplicate Notification,KILLED,2,KILLED,2
+F06,Payment Before Stock Validation,KILLED,1,KILLED,1
+F07,Incorrect Stock Decrement,INVALID,,INVALID,
+F08,Missing Transaction Protection,KILLED,1,KILLED,1

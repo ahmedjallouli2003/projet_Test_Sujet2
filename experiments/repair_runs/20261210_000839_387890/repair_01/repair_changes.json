@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Import of non‑existent package tn.enis.smartorder.services.OrderService",
+        "correction": "Changed import to tn.enis.smartorder.service.OrderService (correct package) and updated the corresponding field type.",
+        "justification": "OrderService resides in package tn.enis.smartorder.service; fixing the import resolves compilation errors without altering test logic."
+    }
+]

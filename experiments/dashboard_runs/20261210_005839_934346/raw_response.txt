@@ -1,0 +1,66 @@
+{
+  "scenarios": [
+    {
+      "name": "testCreateOrderSuccess",
+      "requirement_ids": ["REQ-01","REQ-02","REQ-03","REQ-08"],
+      "description": "Create an order with valid product and quantity; verifies order persistence, status CONFIRMED, total calculation, stock decrement and notification sent.",
+      "mocks": ["PaymentClient","NotificationClient"],
+      "mock_justification": "Payment processing and notification are external integrations; they are mocked to control outcomes."
+    },
+    {
+      "name": "testCreateOrderInsufficientStock",
+      "requirement_ids": ["REQ-04","REQ-12"],
+      "description": "Attempt to create an order when requested quantity exceeds product stock; expects InsufficientStockException and no payment call.",
+      "mocks": ["PaymentClient"],
+      "mock_justification": "Payment should not be invoked when stock validation fails."
+    },
+    {
+      "name": "testCreateOrderPaymentRejected",
+      "requirement_ids": ["REQ-05","REQ-09","REQ-12"],
+      "description": "Create an order with sufficient stock but payment client returns false; expects PaymentFailedException, no order persisted, stock unchanged, and no notification.",
+      "mocks": ["PaymentClient","NotificationClient"],
+      "mock_justification": "Payment outcome is external; notification must not be sent on failure."
+    },
+    {
+      "name": "testCreateOrderInvalidQuantityZero",
+      "requirement_ids": ["REQ-06"],
+      "description": "Provide zero quantity; expects IllegalArgumentException and no side effects.",
+      "mocks": [],
+      "mock_justification": "No external calls are required for invalid input validation."
+    },
+    {
+      "name": "testCreateOrderInvalidQuantityNegative",
+      "requirement_ids": ["REQ-06"],
+      "description": "Provide negative quantity; expects IllegalArgumentException and no side effects.",
+      "mocks": [],
+      "mock_justification": "No external calls are required for invalid input validation."
+    },
+    {
+      "name": "testCreateOrderProductNotFound",
+      "requirement_ids": ["REQ-07","REQ-12"],
+      "description": "Attempt to order a non‑existent product; expects ResourceNotFoundException and no payment invocation.",
+      "mocks": ["PaymentClient"],
+      "mock_justification": "Payment must not be called when product lookup fails."
+    },
+    {
+      "name": "testCreateOrderExactStock",
+      "requirement_ids": ["REQ-11"],
+      "description": "Order quantity equals available stock; expects successful order and stock reduced to zero.",
+      "mocks": ["PaymentClient","NotificationClient"],
+      "mock_justification": "External payment and notification are needed for a successful order."
+    },
+    {
+      "name": "testCreateOrderNotificationFailureTriggersRollback",
+      "requirement_ids": ["REQ-10"],
+      "description": "Simulate a runtime exception in NotificationClient after payment; expects transaction rollback so order is not persisted and stock remains unchanged.",
+      "mocks": ["PaymentClient","NotificationClient"],
+      "mock_justification": "Notification is external; forcing it to fail tests transaction rollback behavior."
+    }
+  ],
+  "files": [
+    {
+      "filename": "OrderServiceGeneratedIT.java",
+      "content": "package tn.enis.smartorder.generated;\n\nimport org.junit.jupiter.api.BeforeEach;\nimport org.junit.jupiter.api.Test;\nimport org.mockito.ArgumentCaptor;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.mock.mockito.MockBean;\nimport tn.enis.smartorder.entity.Order;\nimport tn.enis.smartorder.entity.OrderStatus;\nimport tn.enis.smartorder.entity.Product;\nimport tn.enis.smartorder.exception.InsufficientStockException;\nimport tn.enis.smartorder.exception.PaymentFailedException;\nimport tn.enis.smartorder.exception.ResourceNotFoundException;\nimport tn.enis.smartorder.repository.OrderRepository;\nimport tn.enis.smartorder.repository.ProductRepository;\nimport tn.enis.smartorder.service.OrderService;\nimport tn.enis.smartorder.client.PaymentClient;\nimport tn.enis.smartorder.client.NotificationClient;\nimport tn.enis.smartorder.support.IntegrationTestBase;\n\nimport java.math.BigDecimal;\nimport java.util.Optional;\n\nimport static org.junit.jupiter.api.Assertions.*;\nimport static org.mockito.Mockito.*;\n\npublic class OrderServiceGeneratedIT extends IntegrationTestBase {\n\n    @Autowired\n    private OrderService orderService;\n\n    @Autowired\n    private ProductRepository productRepository;\n\n    @Autowired\n    private OrderRepository orderRepository;\n\n    @MockBean\n    private PaymentClient paymentClient;\n\n    @MockBean\n    private NotificationClient notificationClient;\n\n    @BeforeEach\n    void cleanDatabase() {\n        orderRepository.deleteAll();\n        productRepository.deleteAll();\n    }\n\n    private Product createProduct(BigDecimal price, int stock) {\n        Product p = Product.builder()\n                .name(\"TestProduct\")\n                .price(price)\n                .stock(stock)\n                .build();\n        return productRepository.save(p);\n    }\n\n    @Test\n    void testCreateOrderSuccess() {\n        Product product = createProduct(BigDecimal.valueOf(10.00), 100);\n        int quantity = 5;\n        BigDecimal expectedTotal = product.getPrice().multiply(BigDecimal.valueOf(quantity));\n        when(paymentClient.pay(expectedTotal)).thenReturn(true);\n        doNothing().when(notificationClient).sendConfirmation(any(Order.class));\n\n        Order order = orderService.createOrder(product.getId(), quantity);\n\n        assertNotNull(order.getId());\n        assertEquals(OrderStatus.CONFIRMED, order.getStatus());\n        assertEquals(expectedTotal, order.getTotal());\n        assertEquals(95, productRepository.findById(product.getId()).orElseThrow().getStock());\n        verify(paymentClient, times(1)).pay(expectedTotal);\n        ArgumentCaptor<Order> orderCaptor = ArgumentCaptor.forClass(Order.class);\n        verify(notificationClient, times(1)).sendConfirmation(orderCaptor.capture());\n        assertEquals(order.getId(), orderCaptor.getValue().getId());\n    }\n\n    @Test\n    void testCreateOrderInsufficientStock() {\n        Product product = createProduct(BigDecimal.valueOf(20.00), 3);\n        int quantity = 5;\n        // payment should never be called\n        when(paymentClient.pay(any())).thenReturn(true);\n\n        InsufficientStockException ex = assertThrows(InsufficientStockException.class, () ->\n                orderService.createOrder(product.getId(), quantity)\n        );\n        assertTrue(ex.getMessage().contains(\"Insufficient stock\"));\n        verifyNoInteractions(paymentClient);\n        assertEquals(3, productRepository.findById(product.getId()).orElseThrow().getStock());\n        assertTrue(orderRepository.findAll().isEmpty());\n    }\n\n    @Test\n    void testCreateOrderPaymentRejected() {\n        Product product = createProduct(BigDecimal.valueOf(15.00), 50);\n        int quantity = 2;\n        BigDecimal total = product.getPrice().multiply(BigDecimal.valueOf(quantity));\n        when(paymentClient.pay(total)).thenReturn(false);\n\n        PaymentFailedException ex = assertThrows(PaymentFailedException.class, () ->\n                orderService.createOrder(product.getId(), quantity)\n        );\n        assertTrue(ex.getMessage().contains(\"Payment was rejected\"));\n        verify(paymentClient, times(1)).pay(total);\n        verifyNoInteractions(notificationClient);\n        assertEquals(50, productRepository.findById(product.getId()).orElseThrow().getStock());\n        assertTrue(orderRepository.findAll().isEmpty());\n    }\n\n    @Test\n    void testCreateOrderInvalidQuantityZero() {\n        Product product = createProduct(BigDecimal.valueOf(5.00), 10);\n        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class, () ->\n                orderService.createOrder(product.getId(), 0)\n        );\n        assertTrue(ex.getMessage().contains(\"Quantity must be positive\"));\n        verifyNoInteractions(paymentClient, notificationClient);\n        assertEquals(10, productRepository.findById(product.getId()).orElseThrow().getStock());\n        assertTrue(orderRepository.findAll().isEmpty());\n    }\n\n    @Test\n    void testCreateOrderInvalidQuantityNegative() {\n        Product product = createProduct(BigDecimal.valueOf(5.00), 10);\n        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class, () ->\n                orderService.createOrder(product.getId(), -3)\n        );\n        assertTrue(ex.getMessage().contains(\"Quantity must be positive\"));\n        verifyNoInteractions(paymentClient, notificationClient);\n        assertEquals(10, productRepository.findById(product.getId()).orElseThrow().getStock());\n        assertTrue(orderRepository.findAll().isEmpty());\n    }\n\n    @Test\n    void testCreateOrderProductNotFound() {\n        Long nonExistingId = 9999L;\n        when(paymentClient.pay(any())).thenReturn(true);\n        ResourceNotFoundException ex = assertThrows(ResourceNotFoundException.class, () ->\n                orderService.createOrder(nonExistingId, 1)\n        );\n        assertTrue(ex.getMessage().contains(\"Product not found\"));\n        verifyNoInteractions(paymentClient, notificationClient);\n        assertTrue(orderRepository.findAll().isEmpty());\n    }\n\n    @Test\n    void testCreateOrderExactStock() {\n        Product product = createProduct(BigDecimal.valueOf(12.50), 7);\n        int quantity = 7;\n        BigDecimal total = product.getPrice().multiply(BigDecimal.valueOf(quantity));\n        when(paymentClient.pay(total)).thenReturn(true);\n        doNothing().when(notificationClient).sendConfirmation(any(Order.class));\n\n        Order order = orderService.createOrder(product.getId(), quantity);\n        assertNotNull(order.getId());\n        assertEquals(OrderStatus.CONFIRMED, order.getStatus());\n        assertEquals(0, productRepository.findById(product.getId()).orElseThrow().getStock());\n        verify(paymentClient, times(1)).pay(total);\n        verify(notificationClient, times(1)).sendConfirmation(any(Order.class));\n    }\n\n    @Test\n    void testCreateOrderNotificationFailureTriggersRollback() {\n        Product product = createProduct(BigDecimal.valueOf(30.00), 20);\n        int quantity = 4;\n        BigDecimal total = product.getPrice().multiply(BigDecimal.valueOf(quantity));\n        when(paymentClient.pay(total)).thenReturn(true);\n        doThrow(new RuntimeException(\"Notification failure\"))\n                .when(notificationClient).sendConfirmation(any(Order.class));\n\n        RuntimeException ex = assertThrows(RuntimeException.class, () ->\n                orderService.createOrder(product.getId(), quantity)\n        );\n        assertTrue(ex.getMessage().contains(\"Notification failure\"));\n        // transaction should roll back\n        assertTrue(orderRepository.findAll().isEmpty());\n        assertEquals(20, productRepository.findById(product.getId()).orElseThrow().getStock());\n        verify(paymentClient, times(1)).pay(total);\n        verify(notificationClient, times(1)).sendConfirmation(any(Order.class));\n    }\n}\n"
+    }
+  ]
+}

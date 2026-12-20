@@ -1,0 +1,26 @@
+{
+    "provider": "Groq",
+    "model": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "temperature": 0.5,
+    "max_completion_tokens": 16384,
+    "finish_reason": "stop",
+    "generation_time_seconds": 8.564,
+    "usage": {
+        "completion_tokens": 3639,
+        "prompt_tokens": 4129,
+        "total_tokens": 7768,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 831,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.284157789,
+        "prompt_time": 0.23730928,
+        "completion_time": 7.5763852289999996,
+        "total_time": 7.813694509
+    }
+}

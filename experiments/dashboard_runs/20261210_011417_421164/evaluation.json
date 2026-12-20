@@ -1,0 +1,20 @@
+{
+    "total_tests": 8,
+    "passed": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "test_duration_seconds": 20.145,
+    "success_rate": 100.0,
+    "build_success": true,
+    "execution_time_seconds": 37.177889700004016,
+    "reports_found": 1,
+    "coverage": {
+        "INSTRUCTION": 31.45,
+        "BRANCH": 58.33,
+        "LINE": 31.94,
+        "COMPLEXITY": 25.49,
+        "METHOD": 22.22,
+        "CLASS": 50.0
+    }
+}

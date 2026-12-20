@@ -1,0 +1,33 @@
+{
+    "total_java_files": 22,
+    "included_java_files": 16,
+    "excluded_java_files": 6,
+    "included_files": [
+        "src/main/java/tn/enis/smartorder/client/NotificationClient.java",
+        "src/main/java/tn/enis/smartorder/client/NotificationClientImpl.java",
+        "src/main/java/tn/enis/smartorder/client/PaymentClient.java",
+        "src/main/java/tn/enis/smartorder/client/PaymentClientImpl.java",
+        "src/main/java/tn/enis/smartorder/dto/CreateProductRequest.java",
+        "src/main/java/tn/enis/smartorder/entity/Order.java",
+        "src/main/java/tn/enis/smartorder/entity/OrderStatus.java",
+        "src/main/java/tn/enis/smartorder/entity/Product.java",
+        "src/main/java/tn/enis/smartorder/exception/InsufficientStockException.java",
+        "src/main/java/tn/enis/smartorder/exception/PaymentFailedException.java",
+        "src/main/java/tn/enis/smartorder/exception/ResourceNotFoundException.java",
+        "src/main/java/tn/enis/smartorder/repository/OrderRepository.java",
+        "src/main/java/tn/enis/smartorder/repository/ProductRepository.java",
+        "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "src/main/java/tn/enis/smartorder/service/ProductService.java",
+        "src/main/java/tn/enis/smartorder/service/StockService.java"
+    ],
+    "excluded_files": [
+        "src/main/java/tn/enis/smartorder/controller/OrderController.java",
+        "src/main/java/tn/enis/smartorder/controller/ProductController.java",
+        "src/main/java/tn/enis/smartorder/dto/CreateOrderRequest.java",
+        "src/main/java/tn/enis/smartorder/dto/OrderResponse.java",
+        "src/main/java/tn/enis/smartorder/exception/GlobalExceptionHandler.java",
+        "src/main/java/tn/enis/smartorder/SmartorderApplication.java"
+    ],
+    "context_characters": 20024,
+    "estimated_context_tokens": 5006
+}

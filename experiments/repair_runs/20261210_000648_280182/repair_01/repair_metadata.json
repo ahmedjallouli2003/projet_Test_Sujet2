@@ -1,0 +1,24 @@
+{
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.2,
+    "reasoning_effort": "medium",
+    "finish_reason": "stop",
+    "repair_time_seconds": 5.368,
+    "usage": {
+        "completion_tokens": 2204,
+        "prompt_tokens": 5598,
+        "total_tokens": 7802,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 441,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.283515154,
+        "prompt_time": 0.248221332,
+        "completion_time": 4.555083943,
+        "total_time": 4.803305275
+    }
+}

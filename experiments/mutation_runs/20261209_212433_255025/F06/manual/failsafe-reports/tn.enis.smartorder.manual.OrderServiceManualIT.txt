@@ -1,0 +1,17 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.manual.OrderServiceManualIT
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 15.50 s <<< FAILURE! -- in tn.enis.smartorder.manual.OrderServiceManualIT
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock -- Time elapsed: 0.058 s <<< FAILURE!
+org.mockito.exceptions.verification.NoInteractionsWanted: 
+
+No interactions wanted here:
+-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock(OrderServiceManualIT.java:136)
+But found these interactions on mock 'paymentClientImpl':
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61)
+Actually, above is the only interaction with this mock.
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock(OrderServiceManualIT.java:136)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

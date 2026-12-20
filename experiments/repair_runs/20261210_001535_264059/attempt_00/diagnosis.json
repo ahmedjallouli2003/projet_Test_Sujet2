@@ -1,0 +1,21 @@
+{
+    "error_type": "ASSERTION_FAILURE",
+    "repairable": false,
+    "errors": [
+        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 16.10 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+        "[ERROR] tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess -- Time elapsed: 0.057 s <<< FAILURE!",
+        "[ERROR] Failures: ",
+        "[ERROR]   OrderServiceGeneratedIT.testCreateOrderSuccess:75 expected: <999> but was: <95>",
+        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0",
+        "[ERROR] BUILD FAILURE",
+        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.5.3:verify (default) on project smartorder: There are test failures.",
+        "[ERROR] ",
+        "[ERROR] See C:\\Users\\USER\\Projet-Test-Lahami\\Smartorder\\target\\failsafe-reports for the individual test results.",
+        "[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.",
+        "[ERROR] -> [Help 1]",
+        "[ERROR] ",
+        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+        "[ERROR] "
+    ]
+}

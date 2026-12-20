@@ -1,0 +1,78 @@
+
+[
+    
+    {
+        "id": "F01",
+        "name": "Stock Not Decreased",
+        "description": "The stock remains unchanged after a successful order.",
+        "file": "src/main/java/tn/enis/smartorder/service/StockService.java",
+        "original": "product.setStock(\n                product.getStock() - quantity\n        );",
+        "replacement": "product.setStock(\n                product.getStock()\n        );",
+        "requirement": "REQ-02"
+    },
+    {
+        "id": "F02",
+        "name": "Incorrect Payment Amount",
+        "description": "The payment service receives an incorrect amount.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "paymentClient.pay(total)",
+        "replacement": "paymentClient.pay(total.add(BigDecimal.ONE))",
+        "requirement": "REQ-03"
+    },
+    {
+        "id": "F03",
+        "name": "Ignored Payment Rejection",
+        "description": "An order continues even when payment is rejected.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "if (!paymentAccepted)",
+        "replacement": "if (false)",
+        "requirement": "REQ-05"
+    },
+    {
+        "id": "F04",
+        "name": "Missing Order Persistence",
+        "description": "The order is returned without being persisted.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "Order savedOrder = orderRepository.saveAndFlush(order);",
+        "replacement": "Order savedOrder = order;",
+        "requirement": "REQ-01"
+    },
+    {
+        "id": "F05",
+        "name": "Duplicate Notification",
+        "description": "The confirmation notification is sent twice.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "notificationClient.sendConfirmation(savedOrder);",
+        "replacement": "notificationClient.sendConfirmation(savedOrder);\n        notificationClient.sendConfirmation(savedOrder);",
+        "requirement": "REQ-08"
+    },
+    {
+        "id": "F06",
+        "name": "Payment Before Stock Validation",
+        "description": "Payment is attempted before checking available stock.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "stockService.checkStock(product, quantity);",
+        "replacement": "if (product.getStock() < quantity) {\n            paymentClient.pay(product.getPrice().multiply(BigDecimal.valueOf(quantity)));\n        }\n        stockService.checkStock(product, quantity);",
+        "requirement": "REQ-12"
+    },
+    
+    {
+        "id": "F07",
+        "name": "Incorrect Stock Decrement",
+        "description": "The stock decreases by one regardless of the ordered quantity.",
+        "file": "src/main/java/tn/enis/smartorder/service/StockService.java",
+        "original": "product.setStock(\n                product.getStock() - quantity\n        );",
+        "replacement": "product.setStock(\n                product.getStock() - 1\n        );",
+        "requirement": "REQ-02"
+    },
+
+    {
+        "id": "F08",
+        "name": "Missing Transaction Protection",
+        "description": "Database modifications are not protected by the order service transaction.",
+        "file": "src/main/java/tn/enis/smartorder/service/OrderService.java",
+        "original": "@Transactional\n    public Order createOrder(",
+        "replacement": "public Order createOrder(",
+        "requirement": "REQ-10"
+    }
+]

@@ -1,0 +1,18 @@
+{
+    "suite": "manual",
+    "total_tests": 7,
+    "passed": 6,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "shouldRejectInsufficientStock",
+            "message": "\nNo interactions wanted here:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock(OrderServiceManualIT.java:136)\nBut found these interactions on mock 'paymentClientImpl':\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61)\nActually, above is the only interaction with this mock."
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 26.147,
+    "return_code": 1,
+    "status": "KILLED"
+}

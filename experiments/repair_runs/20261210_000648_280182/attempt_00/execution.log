@@ -1,0 +1,69 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24827 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------------< tn.enis:smartorder >-------------------------
+[INFO] Building SmartOrder 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ smartorder ---
+[INFO] Deleting C:\Users\USER\Projet-Test-Lahami\Smartorder\target
+[INFO] 
+[INFO] --- jacoco:0.8.13:prepare-agent (default) @ smartorder ---
+[INFO] argLine set to -javaagent:C:\\Users\\USER\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.13\\org.jacoco.agent-0.8.13-runtime.jar=destfile=C:\\Users\\USER\\Projet-Test-Lahami\\Smartorder\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ smartorder ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ smartorder ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 22 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ smartorder ---
+[INFO] skip non existing resourceDirectory C:\Users\USER\Projet-Test-Lahami\Smartorder\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ smartorder ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[45,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[45,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[45,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[45,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[45,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[48,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[48,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[48,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[48,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[WARNING] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[48,6] org.springframework.boot.test.mock.mockito.MockBean in org.springframework.boot.test.mock.mockito has been deprecated and marked for removal
+[INFO] 10 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol
+  symbol:   method createNewOrder(java.lang.Long,int)
+  location: variable orderService of type tn.enis.smartorder.service.OrderService
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.365 s
+[INFO] Finished at: 2026-12-10T00:06:59+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.0:testCompile (default-testCompile) on project smartorder: Compilation failure
+[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol
+[ERROR]   symbol:   method createNewOrder(java.lang.Long,int)
+[ERROR]   location: variable orderService of type tn.enis.smartorder.service.OrderService
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+

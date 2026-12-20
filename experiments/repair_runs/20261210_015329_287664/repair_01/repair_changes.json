@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Compilation error: Product class has no method getAvailableStock()",
+        "correction": "Replaced calls to refreshed.getAvailableStock() with refreshed.getStock() in testCreateOrderSuccess (and added comment).",
+        "justification": "Product entity defines a 'stock' field with getter getStock(). Using the correct getter resolves the compilation error while preserving test intent of verifying stock reduction."
+    }
+]

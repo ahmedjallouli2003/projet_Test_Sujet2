@@ -1,0 +1,8 @@
+{
+    "error_type": "COMPILATION_ERROR",
+    "repairable": true,
+    "errors": [
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[72,33] cannot find symbol\n  symbol:   variable APPROVED\n  location: class tn.enis.smartorder.entity.OrderStatus",
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[72,33] cannot find symbol\n[ERROR]   symbol:   variable APPROVED\n[ERROR]   location: class tn.enis.smartorder.entity.OrderStatus"
+    ]
+}

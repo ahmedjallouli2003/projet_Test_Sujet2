@@ -1,0 +1,28 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 5,
+    "failures": 1,
+    "errors": 2,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderNotificationFailureRollback",
+            "message": "expected: <notification error> but was: <Payment was rejected>"
+        }
+    ],
+    "error_tests": [
+        {
+            "name": "testCreateOrderSuccess",
+            "message": "Payment was rejected"
+        },
+        {
+            "name": "testCreateOrderExactStock",
+            "message": "Payment was rejected"
+        }
+    ],
+    "execution_time_seconds": 30.773,
+    "return_code": 1,
+    "status": "REVIEW_REQUIRED",
+    "reason": "Test errors require manual analysis"
+}

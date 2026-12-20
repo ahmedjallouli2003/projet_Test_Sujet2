@@ -1,0 +1,583 @@
+{
+    "summary": {
+        "manual": {
+            "total_runs": 3,
+            "valid_runs": 3,
+            "invalid_runs": 0,
+            "successful_runs": 3,
+            "total_test_executions": 21,
+            "passed_tests": 21,
+            "failed_tests": 0,
+            "unique_tests": 7,
+            "test_pass_rate": 100.0,
+            "suite_stability_rate": 100.0,
+            "flaky_test_count": 0,
+            "flaky_test_rate": 0.0,
+            "flaky_tests": [],
+            "consistently_failing_tests": [],
+            "average_execution_time": 28.581,
+            "median_execution_time": 29.153,
+            "min_execution_time": 27.184,
+            "max_execution_time": 29.407,
+            "standard_deviation": 0.993,
+            "individual_tests": [
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInvalidQuantity",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectNonexistentProduct",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                }
+            ]
+        },
+        "ai": {
+            "total_runs": 3,
+            "valid_runs": 3,
+            "invalid_runs": 0,
+            "successful_runs": 3,
+            "total_test_executions": 24,
+            "passed_tests": 24,
+            "failed_tests": 0,
+            "unique_tests": 8,
+            "test_pass_rate": 100.0,
+            "suite_stability_rate": 100.0,
+            "flaky_test_count": 0,
+            "flaky_test_rate": 0.0,
+            "flaky_tests": [],
+            "consistently_failing_tests": [],
+            "average_execution_time": 28.275,
+            "median_execution_time": 28.449,
+            "min_execution_time": 27.585,
+            "max_execution_time": 28.792,
+            "standard_deviation": 0.508,
+            "individual_tests": [
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInvalidQuantityZero",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderNotificationFailureRollback",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderProductNotFound",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                },
+                {
+                    "test": "tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInvalidQuantityNegative",
+                    "executions": 3,
+                    "passed": 3,
+                    "failed": 0,
+                    "flaky": false,
+                    "pass_rate": 100.0
+                }
+            ]
+        }
+    },
+    "runs": [
+        {
+            "suite": "manual",
+            "iteration": 1,
+            "total_tests": 7,
+            "passed": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "shouldRejectInvalidQuantity",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.918,
+                    "message": ""
+                },
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.212,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectInsufficientStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.051,
+                    "message": ""
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.056,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectNonexistentProduct",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.049,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRollbackWhenNotificationFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.05,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectOrderWhenPaymentFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.038,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 27.184,
+            "return_code": 0
+        },
+        {
+            "suite": "ai",
+            "iteration": 1,
+            "total_tests": 8,
+            "passed": 8,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "testCreateOrderInvalidQuantityZero",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.371,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInsufficientStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.053,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderNotificationFailureRollback",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.049,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderSuccess",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.03,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderProductNotFound",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.019,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderExactStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.023,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderPaymentRejected",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.031,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInvalidQuantityNegative",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.021,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 27.585,
+            "return_code": 0
+        },
+        {
+            "suite": "ai",
+            "iteration": 2,
+            "total_tests": 8,
+            "passed": 8,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "testCreateOrderInvalidQuantityZero",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.454,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInsufficientStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.073,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderNotificationFailureRollback",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.058,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderSuccess",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.032,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderProductNotFound",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.022,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderExactStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.027,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderPaymentRejected",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.033,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInvalidQuantityNegative",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.021,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 28.792,
+            "return_code": 0
+        },
+        {
+            "suite": "manual",
+            "iteration": 2,
+            "total_tests": 7,
+            "passed": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "shouldRejectInvalidQuantity",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.978,
+                    "message": ""
+                },
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.224,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectInsufficientStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.043,
+                    "message": ""
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.041,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectNonexistentProduct",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.038,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRollbackWhenNotificationFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.043,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectOrderWhenPaymentFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.034,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 29.407,
+            "return_code": 0
+        },
+        {
+            "suite": "manual",
+            "iteration": 3,
+            "total_tests": 7,
+            "passed": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "shouldRejectInvalidQuantity",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 1.117,
+                    "message": ""
+                },
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.23,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectInsufficientStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.047,
+                    "message": ""
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.039,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectNonexistentProduct",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.033,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRollbackWhenNotificationFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.04,
+                    "message": ""
+                },
+                {
+                    "name": "shouldRejectOrderWhenPaymentFails",
+                    "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.03,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 29.153,
+            "return_code": 0
+        },
+        {
+            "suite": "ai",
+            "iteration": 3,
+            "total_tests": 8,
+            "passed": 8,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "valid": true,
+            "success": true,
+            "testcases": [
+                {
+                    "name": "testCreateOrderInvalidQuantityZero",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.463,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInsufficientStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.071,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderNotificationFailureRollback",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.064,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderSuccess",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.042,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderProductNotFound",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.033,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderExactStock",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.041,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderPaymentRejected",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.047,
+                    "message": ""
+                },
+                {
+                    "name": "testCreateOrderInvalidQuantityNegative",
+                    "class": "tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                    "status": "PASSED",
+                    "duration_seconds": 0.029,
+                    "message": ""
+                }
+            ],
+            "reason": null,
+            "execution_time_seconds": 28.449,
+            "return_code": 0
+        }
+    ]
+}

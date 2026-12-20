@@ -1,0 +1,8 @@
+{
+    "error_type": "COMPILATION_ERROR",
+    "repairable": true,
+    "errors": [
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n  symbol:   method getAvailableStock()\n  location: variable refreshed of type tn.enis.smartorder.entity.Product",
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n[ERROR]   symbol:   method getAvailableStock()\n[ERROR]   location: variable refreshed of type tn.enis.smartorder.entity.Product"
+    ]
+}

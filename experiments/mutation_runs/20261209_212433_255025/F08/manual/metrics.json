@@ -1,0 +1,18 @@
+{
+    "suite": "manual",
+    "total_tests": 7,
+    "passed": 6,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "shouldRollbackWhenNotificationFails",
+            "message": "expected: <10> but was: <8>"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 26.859,
+    "return_code": 1,
+    "status": "KILLED"
+}

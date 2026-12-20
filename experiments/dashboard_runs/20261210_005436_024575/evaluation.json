@@ -1,0 +1,13 @@
+{
+    "total_tests": 8,
+    "passed": 4,
+    "failures": 2,
+    "errors": 2,
+    "skipped": 0,
+    "test_duration_seconds": 23.481,
+    "success_rate": 50.0,
+    "build_success": false,
+    "execution_time_seconds": 39.68252539999958,
+    "reports_found": 1,
+    "coverage": {}
+}

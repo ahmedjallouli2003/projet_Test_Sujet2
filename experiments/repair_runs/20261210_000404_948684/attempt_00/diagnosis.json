@@ -1,0 +1,8 @@
+{
+    "error_type": "VALIDATION_ERROR",
+    "repairable": true,
+    "message": "OrderServiceGeneratedIT.java must extend IntegrationTestBase",
+    "errors": [
+        "OrderServiceGeneratedIT.java must extend IntegrationTestBase"
+    ]
+}

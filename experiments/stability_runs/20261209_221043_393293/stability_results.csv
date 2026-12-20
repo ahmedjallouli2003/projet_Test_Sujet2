@@ -1,0 +1,7 @@
+﻿suite,iteration,total_tests,passed,failures,errors,skipped,valid,success,execution_time_seconds,reason
+manual,1,7,7,0,0,0,True,True,27.184,
+ai,1,8,8,0,0,0,True,True,27.585,
+ai,2,8,8,0,0,0,True,True,28.792,
+manual,2,7,7,0,0,0,True,True,29.407,
+manual,3,7,7,0,0,0,True,True,29.153,
+ai,3,8,8,0,0,0,True,True,28.449,

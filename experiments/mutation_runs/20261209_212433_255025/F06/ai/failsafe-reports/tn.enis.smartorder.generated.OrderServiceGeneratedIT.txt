@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.generated.OrderServiceGeneratedIT
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 16.47 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock -- Time elapsed: 0.090 s <<< FAILURE!
+org.mockito.exceptions.verification.NeverWantedButInvoked: 
+
+paymentClientImpl bean.pay(<any>);
+Never wanted here:
+-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock(OrderServiceGeneratedIT.java:87)
+But invoked here:
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61) with arguments: [75.00]
+
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock(OrderServiceGeneratedIT.java:87)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

@@ -1,0 +1,22 @@
+{
+    "suite": "manual",
+    "total_tests": 7,
+    "passed": 5,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "shouldCreateOrderSuccessfully",
+            "message": "expected: not <null>"
+        },
+        {
+            "name": "shouldAcceptOrderWithExactStock",
+            "message": "expected: <1> but was: <0>"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 29.602,
+    "return_code": 1,
+    "status": "KILLED"
+}

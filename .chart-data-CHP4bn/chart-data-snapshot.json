@@ -1,0 +1,33 @@
+{
+  "conversion": "chart_data_snapshot",
+  "converted_chart_count": 1,
+  "converted_charts": [
+    {
+      "chart_part": "ppt/slides/charts/chart1.xml",
+      "owner_slide": 9,
+      "point_count": 5,
+      "series_count": 1,
+      "source_note": "SmartOrder, experiments/repair_runs/repair_benchmark.csv, R01 \u00e0 R05. Dur\u00e9es en secondes, arrondies au dixi\u00e8me.",
+      "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+    }
+  ],
+  "detected_chart_owner_slides": [
+    9
+  ],
+  "experimental": true,
+  "input_sha256": "d9f280b42266ee35a1cba624f035b5da154832b90d0fb227377def72bb1a4531",
+  "new_formulas_describe_snapshot_only": true,
+  "output_bytes": 71582,
+  "output_sha256": "919c715d7132ddade617809130fe1573ea66229b35b61d6fd05c40a1913ff452",
+  "portable_chart_validation_passed": true,
+  "portable_validated_owner_slides": [
+    9
+  ],
+  "preserved_existing_workbook_chart_count": 0,
+  "preserved_existing_workbook_charts": [],
+  "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+  "source_formula_required_slides": [],
+  "source_formulas_preserved": false,
+  "source_workbook_preserved": false,
+  "source_workbook_required_slides": []
+}

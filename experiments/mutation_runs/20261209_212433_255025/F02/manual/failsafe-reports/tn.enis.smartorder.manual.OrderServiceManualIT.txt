@@ -1,0 +1,70 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.manual.OrderServiceManualIT
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 2, Errors: 2, Skipped: 0, Time elapsed: 17.54 s <<< FAILURE! -- in tn.enis.smartorder.manual.OrderServiceManualIT
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully -- Time elapsed: 0.099 s <<< ERROR!
+tn.enis.smartorder.exception.PaymentFailedException: Payment was rejected
+	at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:71)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at tn.enis.smartorder.service.OrderService$$SpringCGLIB$$0.createOrder(<generated>)
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully(OrderServiceManualIT.java:84)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock -- Time elapsed: 0.023 s <<< ERROR!
+tn.enis.smartorder.exception.PaymentFailedException: Payment was rejected
+	at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:71)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at tn.enis.smartorder.service.OrderService$$SpringCGLIB$$0.createOrder(<generated>)
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock(OrderServiceManualIT.java:215)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails -- Time elapsed: 0.056 s <<< FAILURE!
+Argument(s) are different! Wanted:
+paymentClientImpl.pay(3000.00);
+-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails(OrderServiceManualIT.java:261)
+Actual invocations have different arguments:
+paymentClientImpl.pay(3001.00);
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)
+
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails(OrderServiceManualIT.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails -- Time elapsed: 0.031 s <<< FAILURE!
+Argument(s) are different! Wanted:
+paymentClientImpl.pay(3000.00);
+-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails(OrderServiceManualIT.java:161)
+Actual invocations have different arguments:
+paymentClientImpl.pay(3001.00);
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)
+
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails(OrderServiceManualIT.java:161)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

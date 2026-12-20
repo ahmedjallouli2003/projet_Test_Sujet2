@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Cannot find method createNewOrder(Long, int) in OrderService",
+        "correction": "Replaced call to orderService.createNewOrder(...) with orderService.createOrder(...), matching the actual service method signature.",
+        "justification": "OrderService defines createOrder(Long productId, int quantity). Updating the test to use this method resolves the compilation error while preserving test intent."
+    }
+]

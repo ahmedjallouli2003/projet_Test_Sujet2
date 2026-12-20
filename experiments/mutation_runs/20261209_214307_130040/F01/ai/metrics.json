@@ -1,0 +1,22 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 6,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderSuccess",
+            "message": "expected: <95> but was: <100>"
+        },
+        {
+            "name": "testCreateOrderExactStock",
+            "message": "expected: <0> but was: <5>"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 25.594,
+    "return_code": 1,
+    "status": "KILLED"
+}

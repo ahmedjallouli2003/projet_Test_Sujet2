@@ -1,0 +1,40 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.generated.OrderServiceGeneratedIT
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 15.22 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess -- Time elapsed: 0.059 s <<< FAILURE!
+org.mockito.exceptions.verification.TooManyActualInvocations: 
+
+notificationClientImpl bean.sendConfirmation(
+    tn.enis.smartorder.entity.Order@37bf6779
+);
+Wanted 1 time:
+-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess(OrderServiceGeneratedIT.java:77)
+But was 2 times:
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)
+
+
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess(OrderServiceGeneratedIT.java:77)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock -- Time elapsed: 0.029 s <<< FAILURE!
+org.mockito.exceptions.verification.TooManyActualInvocations: 
+
+notificationClientImpl bean.sendConfirmation(
+    tn.enis.smartorder.entity.Order@689d9f1c
+);
+Wanted 1 time:
+-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock(OrderServiceGeneratedIT.java:147)
+But was 2 times:
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)
+
+
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock(OrderServiceGeneratedIT.java:147)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

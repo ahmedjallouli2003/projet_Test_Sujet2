@@ -1,0 +1,22 @@
+{
+    "suite": "manual",
+    "total_tests": 7,
+    "passed": 5,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "shouldCreateOrderSuccessfully",
+            "message": "\nnotificationClientImpl.sendConfirmation(\n    <custom argument matcher>\n);\nWanted 1 time:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully(OrderServiceManualIT.java:113)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+        },
+        {
+            "name": "shouldAcceptOrderWithExactStock",
+            "message": "\nnotificationClientImpl.sendConfirmation(\n    <any tn.enis.smartorder.entity.Order>\n);\nWanted 1 time:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock(OrderServiceManualIT.java:232)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 27.086,
+    "return_code": 1,
+    "status": "KILLED"
+}

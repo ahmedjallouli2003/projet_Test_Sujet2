@@ -1,0 +1,22 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 6,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "successfulOrderCreation",
+            "message": "expected: <7> but was: <9>"
+        },
+        {
+            "name": "exactStockBoundary",
+            "message": "expected: <0> but was: <3>"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 29.377,
+    "return_code": 1,
+    "status": "KILLED"
+}

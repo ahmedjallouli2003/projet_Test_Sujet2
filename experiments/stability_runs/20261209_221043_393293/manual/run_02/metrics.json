@@ -1,0 +1,65 @@
+{
+    "suite": "manual",
+    "iteration": 2,
+    "total_tests": 7,
+    "passed": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "valid": true,
+    "success": true,
+    "testcases": [
+        {
+            "name": "shouldRejectInvalidQuantity",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.978,
+            "message": ""
+        },
+        {
+            "name": "shouldCreateOrderSuccessfully",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.224,
+            "message": ""
+        },
+        {
+            "name": "shouldRejectInsufficientStock",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.043,
+            "message": ""
+        },
+        {
+            "name": "shouldAcceptOrderWithExactStock",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.041,
+            "message": ""
+        },
+        {
+            "name": "shouldRejectNonexistentProduct",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.038,
+            "message": ""
+        },
+        {
+            "name": "shouldRollbackWhenNotificationFails",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.043,
+            "message": ""
+        },
+        {
+            "name": "shouldRejectOrderWhenPaymentFails",
+            "class": "tn.enis.smartorder.manual.OrderServiceManualIT",
+            "status": "PASSED",
+            "duration_seconds": 0.034,
+            "message": ""
+        }
+    ],
+    "reason": null,
+    "execution_time_seconds": 29.407,
+    "return_code": 0
+}

@@ -1,0 +1,70 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.generated.OrderServiceGeneratedIT
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 2, Errors: 2, Skipped: 0, Time elapsed: 20.69 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderNotificationFailureTriggersRollback -- Time elapsed: 0.042 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderNotificationFailureTriggersRollback(OrderServiceGeneratedIT.java:176)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess -- Time elapsed: 0.024 s <<< ERROR!
+tn.enis.smartorder.exception.PaymentFailedException: Payment was rejected
+	at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:71)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at tn.enis.smartorder.service.OrderService$$SpringCGLIB$$0.createOrder(<generated>)
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess(OrderServiceGeneratedIT.java:67)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock -- Time elapsed: 0.033 s <<< ERROR!
+tn.enis.smartorder.exception.PaymentFailedException: Payment was rejected
+	at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:71)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at tn.enis.smartorder.service.OrderService$$SpringCGLIB$$0.createOrder(<generated>)
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock(OrderServiceGeneratedIT.java:156)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected -- Time elapsed: 0.088 s <<< FAILURE!
+Argument(s) are different! Wanted:
+paymentClientImpl bean.pay(30.0);
+-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected(OrderServiceGeneratedIT.java:106)
+Actual invocations have different arguments:
+paymentClientImpl bean.pay(30.00);
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)
+
+	at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderPaymentRejected(OrderServiceGeneratedIT.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

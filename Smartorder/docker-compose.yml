@@ -1,0 +1,25 @@
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: smartorder-db
+
+    environment:
+      POSTGRES_DB: smartorder
+      POSTGRES_USER: smartorder
+      POSTGRES_PASSWORD: ahmed550
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smartorder"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

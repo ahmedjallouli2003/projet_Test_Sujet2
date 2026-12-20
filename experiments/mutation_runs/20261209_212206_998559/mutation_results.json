@@ -1,0 +1,35 @@
+{
+    "summary": {
+        "manual": {
+            "total_faults": 1,
+            "killed": 0,
+            "survived": 0,
+            "valid_faults": 0,
+            "unresolved": 1,
+            "mutation_score": null
+        },
+        "ai": {
+            "total_faults": 1,
+            "killed": 0,
+            "survived": 0,
+            "valid_faults": 0,
+            "unresolved": 1,
+            "mutation_score": null
+        }
+    },
+    "faults": [
+        {
+            "id": "F07",
+            "name": "Incorrect Stock Decrement",
+            "description": "The stock decreases by one regardless of the ordered quantity.",
+            "manual": {
+                "status": "INVALID",
+                "reason": "F07: expected exactly one matching instruction, found 0"
+            },
+            "ai": {
+                "status": "INVALID",
+                "reason": "F07: expected exactly one matching instruction, found 0"
+            }
+        }
+    ]
+}

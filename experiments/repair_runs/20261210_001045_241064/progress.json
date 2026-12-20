@@ -1,0 +1,41 @@
+[
+    {
+        "event": "diagnosis",
+        "attempt": 0,
+        "error_type": "COMPILATION_ERROR",
+        "repairable": true,
+        "errors": [
+            "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n  symbol:   method getAvailableStock()\n  location: variable refreshed of type tn.enis.smartorder.entity.Product",
+            "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n[ERROR]   symbol:   method getAvailableStock()\n[ERROR]   location: variable refreshed of type tn.enis.smartorder.entity.Product"
+        ]
+    },
+    {
+        "event": "repair",
+        "attempt": 1,
+        "metadata": {
+            "model": "openai/gpt-oss-120b",
+            "temperature": 0.2,
+            "reasoning_effort": "medium",
+            "finish_reason": "stop",
+            "repair_time_seconds": 5.199,
+            "usage": {
+                "completion_tokens": 2104,
+                "prompt_tokens": 5586,
+                "total_tokens": 7690,
+                "completion_tokens_details": {
+                    "accepted_prediction_tokens": null,
+                    "audio_tokens": null,
+                    "reasoning_tokens": 327,
+                    "rejected_prediction_tokens": null,
+                    "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.282561886,
+                "prompt_time": 0.251179453,
+                "completion_time": 4.3731810079999995,
+                "total_time": 4.624360461
+            }
+        },
+        "status": "ACCEPTED"
+    }
+]

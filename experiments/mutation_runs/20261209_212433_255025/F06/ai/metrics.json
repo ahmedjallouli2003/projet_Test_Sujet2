@@ -1,0 +1,18 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 7,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "testCreateOrderInsufficientStock",
+            "message": "\npaymentClientImpl bean.pay(<any>);\nNever wanted here:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock(OrderServiceGeneratedIT.java:87)\nBut invoked here:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61) with arguments: [75.00]\n"
+        }
+    ],
+    "error_tests": [],
+    "execution_time_seconds": 27.736,
+    "return_code": 1,
+    "status": "KILLED"
+}

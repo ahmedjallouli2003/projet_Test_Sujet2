@@ -1,0 +1,40 @@
+-------------------------------------------------------------------------------
+Test set: tn.enis.smartorder.manual.OrderServiceManualIT
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 15.80 s <<< FAILURE! -- in tn.enis.smartorder.manual.OrderServiceManualIT
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully -- Time elapsed: 0.231 s <<< FAILURE!
+org.mockito.exceptions.verification.TooManyActualInvocations: 
+
+notificationClientImpl.sendConfirmation(
+    <custom argument matcher>
+);
+Wanted 1 time:
+-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully(OrderServiceManualIT.java:113)
+But was 2 times:
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)
+
+
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully(OrderServiceManualIT.java:113)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock -- Time elapsed: 0.042 s <<< FAILURE!
+org.mockito.exceptions.verification.TooManyActualInvocations: 
+
+notificationClientImpl.sendConfirmation(
+    <any tn.enis.smartorder.entity.Order>
+);
+Wanted 1 time:
+-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock(OrderServiceManualIT.java:232)
+But was 2 times:
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)
+-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)
+
+
+	at tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock(OrderServiceManualIT.java:232)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

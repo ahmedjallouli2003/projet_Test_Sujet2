@@ -1,0 +1,8 @@
+{
+    "error_type": "COMPILATION_ERROR",
+    "repairable": true,
+    "errors": [
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n  symbol:   method createNewOrder(java.lang.Long,int)\n  location: variable orderService of type tn.enis.smartorder.service.OrderService",
+        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n[ERROR]   symbol:   method createNewOrder(java.lang.Long,int)\n[ERROR]   location: variable orderService of type tn.enis.smartorder.service.OrderService"
+    ]
+}

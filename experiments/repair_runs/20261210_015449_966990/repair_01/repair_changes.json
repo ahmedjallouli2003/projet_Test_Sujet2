@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Compilation error: Product class has no method getAvailableStock() used in testCreateOrderSuccess.",
+        "correction": "Replaced call to refreshed.getAvailableStock() with refreshed.getStock(), the correct getter for the stock field.",
+        "justification": "Product entity defines a 'stock' field with Lombok-generated getter getStock(). Using the correct getter resolves the compilation error while preserving test intent of verifying stock decrement."
+    }
+]

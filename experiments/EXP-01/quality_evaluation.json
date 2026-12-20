@@ -1,0 +1,32 @@
+{
+    "total_files": 1,
+    "total_tests": 8,
+    "total_assertions": 20,
+    "total_mock_verifications": 7,
+    "overall_quality_score": 66.67,
+    "files": [
+        {
+            "file": "OrderServiceGeneratedIT.java",
+            "test_count": 8,
+            "assertion_count": 20,
+            "mock_verification_count": 7,
+            "passed_checks": 8,
+            "total_checks": 12,
+            "quality_score": 66.67,
+            "checks": {
+                "extends_integration_base": true,
+                "uses_mockito_bean": false,
+                "no_deprecated_mockbean": false,
+                "no_test_transactional": true,
+                "uses_before_each": true,
+                "direct_order_persistence_check": false,
+                "direct_stock_check": true,
+                "uses_bigdecimal_compareto": false,
+                "verifies_payment": true,
+                "verifies_notification": true,
+                "uses_exception_assertions": true,
+                "no_thread_sleep": true
+            }
+        }
+    ]
+}

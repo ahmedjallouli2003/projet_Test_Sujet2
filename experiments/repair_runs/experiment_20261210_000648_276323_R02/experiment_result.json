@@ -1,0 +1,82 @@
+{
+    "final_status": "SUCCESS",
+    "repair_required": true,
+    "repair_successful": true,
+    "repair_attempts": 1,
+    "repair_success_rate": 100.0,
+    "total_repair_time_seconds": 5.368,
+    "total_pipeline_time_seconds": 63.023,
+    "prompt_tokens": 5598,
+    "completion_tokens": 2204,
+    "total_repair_tokens": 7802,
+    "history": [
+        {
+            "event": "diagnosis",
+            "attempt": 0,
+            "error_type": "COMPILATION_ERROR",
+            "repairable": true,
+            "errors": [
+                "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n  symbol:   method createNewOrder(java.lang.Long,int)\n  location: variable orderService of type tn.enis.smartorder.service.OrderService",
+                "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n[ERROR]   symbol:   method createNewOrder(java.lang.Long,int)\n[ERROR]   location: variable orderService of type tn.enis.smartorder.service.OrderService"
+            ]
+        },
+        {
+            "event": "repair",
+            "attempt": 1,
+            "metadata": {
+                "model": "openai/gpt-oss-120b",
+                "temperature": 0.2,
+                "reasoning_effort": "medium",
+                "finish_reason": "stop",
+                "repair_time_seconds": 5.368,
+                "usage": {
+                    "completion_tokens": 2204,
+                    "prompt_tokens": 5598,
+                    "total_tokens": 7802,
+                    "completion_tokens_details": {
+                        "accepted_prediction_tokens": null,
+                        "audio_tokens": null,
+                        "reasoning_tokens": 441,
+                        "rejected_prediction_tokens": null,
+                        "text_tokens": null
+                    },
+                    "prompt_tokens_details": null,
+                    "queue_time": 0.283515154,
+                    "prompt_time": 0.248221332,
+                    "completion_time": 4.555083943,
+                    "total_time": 4.803305275
+                }
+            },
+            "status": "ACCEPTED"
+        },
+        {
+            "event": "execution",
+            "attempt": 1,
+            "status": "SUCCESS",
+            "evaluation": {
+                "total_tests": 8,
+                "passed": 8,
+                "failures": 0,
+                "errors": 0,
+                "skipped": 0,
+                "test_duration_seconds": 12.959,
+                "success_rate": 100.0,
+                "build_success": true,
+                "execution_time_seconds": 22.678804499999387,
+                "reports_found": 1,
+                "coverage": {
+                    "INSTRUCTION": 37.5,
+                    "BRANCH": 58.33,
+                    "LINE": 36.81,
+                    "COMPLEXITY": 29.41,
+                    "METHOD": 26.67,
+                    "CLASS": 62.5
+                }
+            }
+        }
+    ],
+    "case_id": "R02",
+    "case_name": "Invalid service method",
+    "expected_behavior": "SUCCESS",
+    "experiment_passed": true
+}

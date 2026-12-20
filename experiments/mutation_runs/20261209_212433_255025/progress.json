@@ -1,0 +1,310 @@
+[
+    {
+        "id": "F01",
+        "name": "Stock Not Decreased",
+        "description": "The stock remains unchanged after a successful order.",
+        "manual": {
+            "status": "INVALID",
+            "reason": "F01: expected exactly one matching instruction, found 0"
+        },
+        "ai": {
+            "status": "INVALID",
+            "reason": "F01: expected exactly one matching instruction, found 0"
+        }
+    },
+    {
+        "id": "F02",
+        "name": "Incorrect Payment Amount",
+        "description": "The payment service receives an incorrect amount.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 3,
+            "failures": 2,
+            "errors": 2,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldRollbackWhenNotificationFails",
+                    "message": "\nArgument(s) are different! Wanted:\npaymentClientImpl.pay(3000.00);\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails(OrderServiceManualIT.java:261)\nActual invocations have different arguments:\npaymentClientImpl.pay(3001.00);\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)\n"
+                },
+                {
+                    "name": "shouldRejectOrderWhenPaymentFails",
+                    "message": "\nArgument(s) are different! Wanted:\npaymentClientImpl.pay(3000.00);\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails(OrderServiceManualIT.java:161)\nActual invocations have different arguments:\npaymentClientImpl.pay(3001.00);\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)\n"
+                }
+            ],
+            "error_tests": [
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "message": "Payment was rejected"
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "message": "Payment was rejected"
+                }
+            ],
+            "execution_time_seconds": 30.347,
+            "return_code": 1,
+            "status": "REVIEW_REQUIRED",
+            "reason": "Test errors require manual analysis"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 5,
+            "failures": 1,
+            "errors": 2,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderNotificationFailureRollback",
+                    "message": "expected: <notification error> but was: <Payment was rejected>"
+                }
+            ],
+            "error_tests": [
+                {
+                    "name": "testCreateOrderSuccess",
+                    "message": "Payment was rejected"
+                },
+                {
+                    "name": "testCreateOrderExactStock",
+                    "message": "Payment was rejected"
+                }
+            ],
+            "execution_time_seconds": 30.773,
+            "return_code": 1,
+            "status": "REVIEW_REQUIRED",
+            "reason": "Test errors require manual analysis"
+        }
+    },
+    {
+        "id": "F03",
+        "name": "Ignored Payment Rejection",
+        "description": "An order continues even when payment is rejected.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 6,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldRejectOrderWhenPaymentFails",
+                    "message": "Expected tn.enis.smartorder.exception.PaymentFailedException to be thrown, but nothing was thrown."
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 28.303,
+            "return_code": 1,
+            "status": "KILLED"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 7,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderPaymentRejected",
+                    "message": "Expected tn.enis.smartorder.exception.PaymentFailedException to be thrown, but nothing was thrown."
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 30.183,
+            "return_code": 1,
+            "status": "KILLED"
+        }
+    },
+    {
+        "id": "F04",
+        "name": "Missing Order Persistence",
+        "description": "The order is returned without being persisted.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 5,
+            "failures": 2,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "message": "expected: not <null>"
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "message": "expected: <1> but was: <0>"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 29.602,
+            "return_code": 1,
+            "status": "KILLED"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 7,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderSuccess",
+                    "message": "expected: not <null>"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 26.603,
+            "return_code": 1,
+            "status": "KILLED"
+        }
+    },
+    {
+        "id": "F05",
+        "name": "Duplicate Notification",
+        "description": "The confirmation notification is sent twice.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 5,
+            "failures": 2,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldCreateOrderSuccessfully",
+                    "message": "\nnotificationClientImpl.sendConfirmation(\n    <custom argument matcher>\n);\nWanted 1 time:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldCreateOrderSuccessfully(OrderServiceManualIT.java:113)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+                },
+                {
+                    "name": "shouldAcceptOrderWithExactStock",
+                    "message": "\nnotificationClientImpl.sendConfirmation(\n    <any tn.enis.smartorder.entity.Order>\n);\nWanted 1 time:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldAcceptOrderWithExactStock(OrderServiceManualIT.java:232)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 27.086,
+            "return_code": 1,
+            "status": "KILLED"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 6,
+            "failures": 2,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderSuccess",
+                    "message": "\nnotificationClientImpl bean.sendConfirmation(\n    tn.enis.smartorder.entity.Order@37bf6779\n);\nWanted 1 time:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess(OrderServiceGeneratedIT.java:77)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+                },
+                {
+                    "name": "testCreateOrderExactStock",
+                    "message": "\nnotificationClientImpl bean.sendConfirmation(\n    tn.enis.smartorder.entity.Order@689d9f1c\n);\nWanted 1 time:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderExactStock(OrderServiceGeneratedIT.java:147)\nBut was 2 times:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:92)\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:93)\n\n"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 26.111,
+            "return_code": 1,
+            "status": "KILLED"
+        }
+    },
+    {
+        "id": "F06",
+        "name": "Payment Before Stock Validation",
+        "description": "Payment is attempted before checking available stock.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 6,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldRejectInsufficientStock",
+                    "message": "\nNo interactions wanted here:\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectInsufficientStock(OrderServiceManualIT.java:136)\nBut found these interactions on mock 'paymentClientImpl':\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61)\nActually, above is the only interaction with this mock."
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 26.147,
+            "return_code": 1,
+            "status": "KILLED"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 7,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderInsufficientStock",
+                    "message": "\npaymentClientImpl bean.pay(<any>);\nNever wanted here:\n-> at tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderInsufficientStock(OrderServiceGeneratedIT.java:87)\nBut invoked here:\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:61) with arguments: [75.00]\n"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 27.736,
+            "return_code": 1,
+            "status": "KILLED"
+        }
+    },
+    {
+        "id": "F07",
+        "name": "Incorrect Stock Decrement",
+        "description": "The stock decreases by one regardless of the ordered quantity.",
+        "manual": {
+            "status": "INVALID",
+            "reason": "F07: expected exactly one matching instruction, found 0"
+        },
+        "ai": {
+            "status": "INVALID",
+            "reason": "F07: expected exactly one matching instruction, found 0"
+        }
+    },
+    {
+        "id": "F08",
+        "name": "Missing Transaction Protection",
+        "description": "Database modifications are not protected by the order service transaction.",
+        "manual": {
+            "suite": "manual",
+            "total_tests": 7,
+            "passed": 6,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "shouldRollbackWhenNotificationFails",
+                    "message": "expected: <10> but was: <8>"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 26.859,
+            "return_code": 1,
+            "status": "KILLED"
+        },
+        "ai": {
+            "suite": "ai",
+            "total_tests": 8,
+            "passed": 7,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "failed_tests": [
+                {
+                    "name": "testCreateOrderNotificationFailureRollback",
+                    "message": "expected: <true> but was: <false>"
+                }
+            ],
+            "error_tests": [],
+            "execution_time_seconds": 27.003,
+            "return_code": 1,
+            "status": "KILLED"
+        }
+    }
+]

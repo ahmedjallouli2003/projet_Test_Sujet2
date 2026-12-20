@@ -1,0 +1,32 @@
+{
+    "suite": "manual",
+    "total_tests": 7,
+    "passed": 3,
+    "failures": 2,
+    "errors": 2,
+    "skipped": 0,
+    "failed_tests": [
+        {
+            "name": "shouldRollbackWhenNotificationFails",
+            "message": "\nArgument(s) are different! Wanted:\npaymentClientImpl.pay(3000.00);\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRollbackWhenNotificationFails(OrderServiceManualIT.java:261)\nActual invocations have different arguments:\npaymentClientImpl.pay(3001.00);\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)\n"
+        },
+        {
+            "name": "shouldRejectOrderWhenPaymentFails",
+            "message": "\nArgument(s) are different! Wanted:\npaymentClientImpl.pay(3000.00);\n-> at tn.enis.smartorder.manual.OrderServiceManualIT.shouldRejectOrderWhenPaymentFails(OrderServiceManualIT.java:161)\nActual invocations have different arguments:\npaymentClientImpl.pay(3001.00);\n-> at tn.enis.smartorder.service.OrderService.createOrder(OrderService.java:67)\n"
+        }
+    ],
+    "error_tests": [
+        {
+            "name": "shouldCreateOrderSuccessfully",
+            "message": "Payment was rejected"
+        },
+        {
+            "name": "shouldAcceptOrderWithExactStock",
+            "message": "Payment was rejected"
+        }
+    ],
+    "execution_time_seconds": 30.347,
+    "return_code": 1,
+    "status": "REVIEW_REQUIRED",
+    "reason": "Test errors require manual analysis"
+}

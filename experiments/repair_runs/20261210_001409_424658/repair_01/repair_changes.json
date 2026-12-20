@@ -1,0 +1,8 @@
+[
+    {
+        "filename": "OrderServiceGeneratedIT.java",
+        "error": "Compilation error: OrderStatus.APPROVED does not exist; enum defines CONFIRMED, PENDING, CANCELLED, FAILED.",
+        "correction": "Replaced OrderStatus.APPROVED with OrderStatus.CONFIRMED in testCreateOrderSuccess assertion.",
+        "justification": "CONFIRMED is the correct status for a successful order per business logic and enum definition; fixing the enum reference resolves the compilation error without altering test intent."
+    }
+]

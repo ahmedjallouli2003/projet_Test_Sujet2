@@ -1,0 +1,13 @@
+{
+    "suite": "ai",
+    "total_tests": 8,
+    "passed": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "failed_tests": [],
+    "error_tests": [],
+    "execution_time_seconds": 28.109,
+    "return_code": 0,
+    "status": "SURVIVED"
+}

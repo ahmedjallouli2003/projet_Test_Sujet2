@@ -1,0 +1,479 @@
+{
+    "summary": {
+        "total_experiments": 6,
+        "repair_cases": 5,
+        "successful_repairs": 5,
+        "repair_success_rate": 100.0,
+        "average_repair_attempts": 1,
+        "average_repair_time_seconds": 5.151,
+        "total_repair_tokens": 38245,
+        "control_cases": 1,
+        "successful_controls": 1
+    },
+    "experiments": [
+        {
+            "final_status": "SUCCESS",
+            "repair_required": true,
+            "repair_successful": true,
+            "repair_attempts": 1,
+            "repair_success_rate": 100.0,
+            "total_repair_time_seconds": 5.814,
+            "total_pipeline_time_seconds": 44.936,
+            "prompt_tokens": 5463,
+            "completion_tokens": 2000,
+            "total_repair_tokens": 7463,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "VALIDATION_ERROR",
+                    "repairable": true,
+                    "message": "OrderServiceGeneratedIT.java must extend IntegrationTestBase",
+                    "errors": [
+                        "OrderServiceGeneratedIT.java must extend IntegrationTestBase"
+                    ]
+                },
+                {
+                    "event": "repair",
+                    "attempt": 1,
+                    "metadata": {
+                        "model": "openai/gpt-oss-120b",
+                        "temperature": 0.2,
+                        "reasoning_effort": "medium",
+                        "finish_reason": "stop",
+                        "repair_time_seconds": 5.814,
+                        "usage": {
+                            "completion_tokens": 2000,
+                            "prompt_tokens": 5463,
+                            "total_tokens": 7463,
+                            "completion_tokens_details": {
+                                "accepted_prediction_tokens": null,
+                                "audio_tokens": null,
+                                "reasoning_tokens": 242,
+                                "rejected_prediction_tokens": null,
+                                "text_tokens": null
+                            },
+                            "prompt_tokens_details": null,
+                            "queue_time": 0.058739142,
+                            "prompt_time": 0.920131549,
+                            "completion_time": 4.50591659,
+                            "total_time": 5.426048139
+                        }
+                    },
+                    "status": "ACCEPTED"
+                },
+                {
+                    "event": "execution",
+                    "attempt": 1,
+                    "status": "SUCCESS",
+                    "evaluation": {
+                        "total_tests": 8,
+                        "passed": 8,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "test_duration_seconds": 14.771,
+                        "success_rate": 100.0,
+                        "build_success": true,
+                        "execution_time_seconds": 27.036782900002436,
+                        "reports_found": 1,
+                        "coverage": {
+                            "INSTRUCTION": 37.5,
+                            "BRANCH": 58.33,
+                            "LINE": 36.81,
+                            "COMPLEXITY": 29.41,
+                            "METHOD": 26.67,
+                            "CLASS": 62.5
+                        }
+                    }
+                }
+            ],
+            "case_id": "R01",
+            "case_name": "Missing IntegrationTestBase",
+            "expected_behavior": "SUCCESS",
+            "experiment_passed": true
+        },
+        {
+            "final_status": "SUCCESS",
+            "repair_required": true,
+            "repair_successful": true,
+            "repair_attempts": 1,
+            "repair_success_rate": 100.0,
+            "total_repair_time_seconds": 5.368,
+            "total_pipeline_time_seconds": 63.023,
+            "prompt_tokens": 5598,
+            "completion_tokens": 2204,
+            "total_repair_tokens": 7802,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "COMPILATION_ERROR",
+                    "repairable": true,
+                    "errors": [
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n  symbol:   method createNewOrder(java.lang.Long,int)\n  location: variable orderService of type tn.enis.smartorder.service.OrderService",
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[69,35] cannot find symbol\n[ERROR]   symbol:   method createNewOrder(java.lang.Long,int)\n[ERROR]   location: variable orderService of type tn.enis.smartorder.service.OrderService"
+                    ]
+                },
+                {
+                    "event": "repair",
+                    "attempt": 1,
+                    "metadata": {
+                        "model": "openai/gpt-oss-120b",
+                        "temperature": 0.2,
+                        "reasoning_effort": "medium",
+                        "finish_reason": "stop",
+                        "repair_time_seconds": 5.368,
+                        "usage": {
+                            "completion_tokens": 2204,
+                            "prompt_tokens": 5598,
+                            "total_tokens": 7802,
+                            "completion_tokens_details": {
+                                "accepted_prediction_tokens": null,
+                                "audio_tokens": null,
+                                "reasoning_tokens": 441,
+                                "rejected_prediction_tokens": null,
+                                "text_tokens": null
+                            },
+                            "prompt_tokens_details": null,
+                            "queue_time": 0.283515154,
+                            "prompt_time": 0.248221332,
+                            "completion_time": 4.555083943,
+                            "total_time": 4.803305275
+                        }
+                    },
+                    "status": "ACCEPTED"
+                },
+                {
+                    "event": "execution",
+                    "attempt": 1,
+                    "status": "SUCCESS",
+                    "evaluation": {
+                        "total_tests": 8,
+                        "passed": 8,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "test_duration_seconds": 12.959,
+                        "success_rate": 100.0,
+                        "build_success": true,
+                        "execution_time_seconds": 22.678804499999387,
+                        "reports_found": 1,
+                        "coverage": {
+                            "INSTRUCTION": 37.5,
+                            "BRANCH": 58.33,
+                            "LINE": 36.81,
+                            "COMPLEXITY": 29.41,
+                            "METHOD": 26.67,
+                            "CLASS": 62.5
+                        }
+                    }
+                }
+            ],
+            "case_id": "R02",
+            "case_name": "Invalid service method",
+            "expected_behavior": "SUCCESS",
+            "experiment_passed": true
+        },
+        {
+            "final_status": "SUCCESS",
+            "repair_required": true,
+            "repair_successful": true,
+            "repair_attempts": 1,
+            "repair_success_rate": 100.0,
+            "total_repair_time_seconds": 4.654,
+            "total_pipeline_time_seconds": 102.399,
+            "prompt_tokens": 5631,
+            "completion_tokens": 2063,
+            "total_repair_tokens": 7694,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "COMPILATION_ERROR",
+                    "repairable": true,
+                    "errors": [
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[27,35] package tn.enis.smartorder.services does not exist",
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[34,13] cannot find symbol\n  symbol:   class OrderService\n  location: class tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[34,13] cannot find symbol\n[ERROR]   symbol:   class OrderService\n[ERROR]   location: class tn.enis.smartorder.generated.OrderServiceGeneratedIT"
+                    ]
+                },
+                {
+                    "event": "repair",
+                    "attempt": 1,
+                    "metadata": {
+                        "model": "openai/gpt-oss-120b",
+                        "temperature": 0.2,
+                        "reasoning_effort": "medium",
+                        "finish_reason": "stop",
+                        "repair_time_seconds": 4.654,
+                        "usage": {
+                            "completion_tokens": 2063,
+                            "prompt_tokens": 5631,
+                            "total_tokens": 7694,
+                            "completion_tokens_details": {
+                                "accepted_prediction_tokens": null,
+                                "audio_tokens": null,
+                                "reasoning_tokens": 306,
+                                "rejected_prediction_tokens": null,
+                                "text_tokens": null
+                            },
+                            "prompt_tokens_details": {
+                                "audio_tokens": null,
+                                "cache_write_tokens": null,
+                                "cached_tokens": 3840,
+                                "image_tokens": null,
+                                "text_tokens": null
+                            },
+                            "queue_time": 0.050398409,
+                            "prompt_time": 0.08785606,
+                            "completion_time": 4.2747517760000004,
+                            "total_time": 4.3626078360000005
+                        }
+                    },
+                    "status": "ACCEPTED"
+                },
+                {
+                    "event": "execution",
+                    "attempt": 1,
+                    "status": "SUCCESS",
+                    "evaluation": {
+                        "total_tests": 8,
+                        "passed": 8,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "test_duration_seconds": 16.245,
+                        "success_rate": 100.0,
+                        "build_success": true,
+                        "execution_time_seconds": 26.829446499999904,
+                        "reports_found": 1,
+                        "coverage": {
+                            "INSTRUCTION": 37.5,
+                            "BRANCH": 58.33,
+                            "LINE": 36.81,
+                            "COMPLEXITY": 29.41,
+                            "METHOD": 26.67,
+                            "CLASS": 62.5
+                        }
+                    }
+                }
+            ],
+            "case_id": "R03",
+            "case_name": "Invalid Java import",
+            "expected_behavior": "SUCCESS",
+            "experiment_passed": true
+        },
+        {
+            "final_status": "SUCCESS",
+            "repair_required": true,
+            "repair_successful": true,
+            "repair_attempts": 1,
+            "repair_success_rate": 100.0,
+            "total_repair_time_seconds": 5.199,
+            "total_pipeline_time_seconds": 58.671,
+            "prompt_tokens": 5586,
+            "completion_tokens": 2104,
+            "total_repair_tokens": 7690,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "COMPILATION_ERROR",
+                    "repairable": true,
+                    "errors": [
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n  symbol:   method getAvailableStock()\n  location: variable refreshed of type tn.enis.smartorder.entity.Product",
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[75,35] cannot find symbol\n[ERROR]   symbol:   method getAvailableStock()\n[ERROR]   location: variable refreshed of type tn.enis.smartorder.entity.Product"
+                    ]
+                },
+                {
+                    "event": "repair",
+                    "attempt": 1,
+                    "metadata": {
+                        "model": "openai/gpt-oss-120b",
+                        "temperature": 0.2,
+                        "reasoning_effort": "medium",
+                        "finish_reason": "stop",
+                        "repair_time_seconds": 5.199,
+                        "usage": {
+                            "completion_tokens": 2104,
+                            "prompt_tokens": 5586,
+                            "total_tokens": 7690,
+                            "completion_tokens_details": {
+                                "accepted_prediction_tokens": null,
+                                "audio_tokens": null,
+                                "reasoning_tokens": 327,
+                                "rejected_prediction_tokens": null,
+                                "text_tokens": null
+                            },
+                            "prompt_tokens_details": null,
+                            "queue_time": 0.282561886,
+                            "prompt_time": 0.251179453,
+                            "completion_time": 4.3731810079999995,
+                            "total_time": 4.624360461
+                        }
+                    },
+                    "status": "ACCEPTED"
+                },
+                {
+                    "event": "execution",
+                    "attempt": 1,
+                    "status": "SUCCESS",
+                    "evaluation": {
+                        "total_tests": 8,
+                        "passed": 8,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "test_duration_seconds": 15.416,
+                        "success_rate": 100.0,
+                        "build_success": true,
+                        "execution_time_seconds": 26.87635269999737,
+                        "reports_found": 1,
+                        "coverage": {
+                            "INSTRUCTION": 37.5,
+                            "BRANCH": 58.33,
+                            "LINE": 36.81,
+                            "COMPLEXITY": 29.41,
+                            "METHOD": 26.67,
+                            "CLASS": 62.5
+                        }
+                    }
+                }
+            ],
+            "case_id": "R04",
+            "case_name": "Invalid entity getter",
+            "expected_behavior": "SUCCESS",
+            "experiment_passed": true
+        },
+        {
+            "final_status": "SUCCESS",
+            "repair_required": true,
+            "repair_successful": true,
+            "repair_attempts": 1,
+            "repair_success_rate": 100.0,
+            "total_repair_time_seconds": 4.721,
+            "total_pipeline_time_seconds": 73.679,
+            "prompt_tokens": 5576,
+            "completion_tokens": 2020,
+            "total_repair_tokens": 7596,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "COMPILATION_ERROR",
+                    "repairable": true,
+                    "errors": [
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[72,33] cannot find symbol\n  symbol:   variable APPROVED\n  location: class tn.enis.smartorder.entity.OrderStatus",
+                        "[ERROR] /C:/Users/USER/Projet-Test-Lahami/Smartorder/src/test/java/tn/enis/smartorder/generated/OrderServiceGeneratedIT.java:[72,33] cannot find symbol\n[ERROR]   symbol:   variable APPROVED\n[ERROR]   location: class tn.enis.smartorder.entity.OrderStatus"
+                    ]
+                },
+                {
+                    "event": "repair",
+                    "attempt": 1,
+                    "metadata": {
+                        "model": "openai/gpt-oss-120b",
+                        "temperature": 0.2,
+                        "reasoning_effort": "medium",
+                        "finish_reason": "stop",
+                        "repair_time_seconds": 4.721,
+                        "usage": {
+                            "completion_tokens": 2020,
+                            "prompt_tokens": 5576,
+                            "total_tokens": 7596,
+                            "completion_tokens_details": {
+                                "accepted_prediction_tokens": null,
+                                "audio_tokens": null,
+                                "reasoning_tokens": 245,
+                                "rejected_prediction_tokens": null,
+                                "text_tokens": null
+                            },
+                            "prompt_tokens_details": {
+                                "audio_tokens": null,
+                                "cache_write_tokens": null,
+                                "cached_tokens": 3840,
+                                "image_tokens": null,
+                                "text_tokens": null
+                            },
+                            "queue_time": 0.049868747,
+                            "prompt_time": 0.080083084,
+                            "completion_time": 4.325475205,
+                            "total_time": 4.405558289
+                        }
+                    },
+                    "status": "ACCEPTED"
+                },
+                {
+                    "event": "execution",
+                    "attempt": 1,
+                    "status": "SUCCESS",
+                    "evaluation": {
+                        "total_tests": 8,
+                        "passed": 8,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "test_duration_seconds": 13.959,
+                        "success_rate": 100.0,
+                        "build_success": true,
+                        "execution_time_seconds": 23.504069100003107,
+                        "reports_found": 1,
+                        "coverage": {
+                            "INSTRUCTION": 37.5,
+                            "BRANCH": 58.33,
+                            "LINE": 36.81,
+                            "COMPLEXITY": 29.41,
+                            "METHOD": 26.67,
+                            "CLASS": 62.5
+                        }
+                    }
+                }
+            ],
+            "case_id": "R05",
+            "case_name": "Invalid enum constant",
+            "expected_behavior": "SUCCESS",
+            "experiment_passed": true
+        },
+        {
+            "final_status": "MANUAL_REVIEW_REQUIRED",
+            "repair_required": false,
+            "repair_successful": false,
+            "repair_attempts": 0,
+            "repair_success_rate": null,
+            "total_repair_time_seconds": 0,
+            "total_pipeline_time_seconds": 29.242,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_repair_tokens": 0,
+            "history": [
+                {
+                    "event": "diagnosis",
+                    "attempt": 0,
+                    "error_type": "ASSERTION_FAILURE",
+                    "repairable": false,
+                    "errors": [
+                        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 16.10 s <<< FAILURE! -- in tn.enis.smartorder.generated.OrderServiceGeneratedIT",
+                        "[ERROR] tn.enis.smartorder.generated.OrderServiceGeneratedIT.testCreateOrderSuccess -- Time elapsed: 0.057 s <<< FAILURE!",
+                        "[ERROR] Failures: ",
+                        "[ERROR]   OrderServiceGeneratedIT.testCreateOrderSuccess:75 expected: <999> but was: <95>",
+                        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0",
+                        "[ERROR] BUILD FAILURE",
+                        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.5.3:verify (default) on project smartorder: There are test failures.",
+                        "[ERROR] ",
+                        "[ERROR] See C:\\Users\\USER\\Projet-Test-Lahami\\Smartorder\\target\\failsafe-reports for the individual test results.",
+                        "[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.",
+                        "[ERROR] -> [Help 1]",
+                        "[ERROR] ",
+                        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+                        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+                        "[ERROR] "
+                    ]
+                }
+            ],
+            "case_id": "R06",
+            "case_name": "Incorrect business assertion",
+            "expected_behavior": "MANUAL_REVIEW_REQUIRED",
+            "experiment_passed": true
+        }
+    ]
+}

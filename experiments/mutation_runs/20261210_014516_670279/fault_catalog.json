@@ -1,0 +1,11 @@
+[
+    {
+        "id": "F07",
+        "name": "Incorrect Stock Decrement",
+        "description": "The stock decreases by one regardless of the ordered quantity.",
+        "file": "src/main/java/tn/enis/smartorder/service/StockService.java",
+        "original": "product.setStock(\n                product.getStock() - quantity\n        );",
+        "replacement": "product.setStock(\n                product.getStock() - 1\n        );",
+        "requirement": "REQ-02"
+    }
+]

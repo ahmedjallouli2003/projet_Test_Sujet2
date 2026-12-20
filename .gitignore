@@ -1,0 +1,66 @@
+# ==========================
+# Python
+# ==========================
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# ==========================
+# Secrets
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Java / Maven
+# ==========================
+target/
+*.class
+*.jar
+*.war
+
+# ==========================
+# Generated testing reports
+# ==========================
+**/jacoco/
+**/failsafe-reports/
+**/surefire-reports/
+*.exec
+*.log
+
+# ==========================
+# Intermediate AI artifacts
+# ==========================
+**/raw_repair_response.txt
+**/raw_response.txt
+**/progress.json
+
+# ==========================
+# IDE
+# ==========================
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# ==========================
+# Frontend
+# ==========================
+node_modules/
+dist/
+build/
+
+# ==========================
+# Operating system
+# ==========================
+.DS_Store
+Thumbs.db
